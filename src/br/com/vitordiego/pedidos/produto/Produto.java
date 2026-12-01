@@ -19,6 +19,7 @@ public class Produto {
 
     public Produto(String nome, String marca, String embalagem, BigDecimal preco,
                    TipoProduto tipoProduto, Categoria categoria, LocalDate dataValidade) {
+        this.id = GeradorId.gerar();
 
         if (nome == null || nome.isBlank()) {
             throw new IllegalArgumentException("Nome do produto é obrigatório");
